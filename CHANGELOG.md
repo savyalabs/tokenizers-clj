@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.11.3] - 2026-12-07
+
+### Changed
+
+- Bump DJL tokenizers to 0.41.0.
+
 ## [0.11.2] - 2026-11-03
 
 ### Changed
